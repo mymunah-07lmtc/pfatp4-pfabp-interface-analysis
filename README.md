@@ -125,7 +125,7 @@ The scripts in `scripts/` reflect exploratory workflows preserved for transparen
 
 ## Primary Structural Reference
 
-Haile, M. T., Shukla, A., Zhen, J., Mather, M. W., Bhatnagar, S., Morrisey, J. M., Zhang, Z., Vaidya, A. B., & Ho, C. M. (2025). Endogenous structure of antimalarial target PfATP4 reveals an apicomplexan-specific P-type ATPase modulator. *Nature Communications*, 16, 9092. https://doi.org
+Haile, M. T., Shukla, A., Zhen, J., Mather, M. W., Bhatnagar, S., Morrisey, J. M., Zhang, Z., Vaidya, A. B., & Ho, C. M. (2025). Endogenous structure of antimalarial target PfATP4 reveals an apicomplexan-specific P-type ATPase modulator. *Nature Communications*, 16, 9092. [https://doi.org](https://doi.org/10.1038/s41467-025-64815-y)
 
 
 ## Author
